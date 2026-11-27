@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" fill="none">
+  <!-- Kerala Temple Elephant with Mahout - Animated SVG -->
+  
+  <!-- === ELEPHANT BODY === -->
+  <g id="elephant-group">
+    <!-- Main Body -->
+    <ellipse cx="140" cy="160" rx="75" ry="55" fill="#3D3D3D"/>
+    <!-- Body highlight -->
+    <ellipse cx="130" cy="150" rx="60" ry="40" fill="#4A4A4A" opacity="0.5"/>
+    
+    <!-- Head -->
+    <ellipse cx="72" cy="118" rx="42" ry="38" fill="#3D3D3D"/>
+    <!-- Forehead dome -->
+    <ellipse cx="68" cy="105" rx="28" ry="22" fill="#454545" opacity="0.4"/>
+    
+    <!-- Ear -->
+    <path d="M42 100 Q15 85 20 120 Q22 145 45 140 Q38 125 42 100Z" fill="#4D4D4D" stroke="#333" stroke-width="1"/>
+    <path d="M40 105 Q22 95 25 120 Q27 138 43 135" fill="#6B5B52" opacity="0.4"/>
+    
+    <!-- Eye -->
+    <ellipse cx="58" cy="112" rx="5" ry="4" fill="#1a1a1a"/>
+    <ellipse cx="57" cy="111" rx="2" ry="1.5" fill="#444"/>
+    
+    <!-- Trunk -->
+    <path d="M42 128 Q30 145 28 165 Q26 180 32 195 Q36 205 38 215 Q40 225 44 230 Q48 234 50 228 Q48 218 46 210 Q42 195 42 185 Q42 170 48 155 Q52 142 50 132Z" 
+          fill="#3D3D3D" stroke="#333" stroke-width="0.8"/>
+    <!-- Trunk ridges -->
+    <path d="M34 170 Q40 168 46 172" stroke="#555" stroke-width="0.6" fill="none" opacity="0.6"/>
+    <path d="M33 180 Q39 178 45 182" stroke="#555" stroke-width="0.6" fill="none" opacity="0.6"/>
+    <path d="M34 190 Q39 188 44 192" stroke="#555" stroke-width="0.6" fill="none" opacity="0.6"/>
+    
+    <!-- Tusks -->
+    <path d="M48 138 Q42 155 40 168 Q39 175 42 172" fill="#FFEEDD" stroke="#DDD" stroke-width="0.8"/>
+    <path d="M55 140 Q50 155 48 165 Q47 170 50 168" fill="#FFEEDD" stroke="#DDD" stroke-width="0.8"/>
+    
+    <!-- === LEGS === -->
+    <!-- Front Left Leg -->
+    <g id="front-left-leg">
+      <rect x="92" y="195" width="22" height="55" rx="10" fill="#3D3D3D"/>
+      <ellipse cx="103" cy="250" rx="14" ry="6" fill="#333"/>
+      <!-- Toenails -->
+      <circle cx="95" cy="250" r="2.5" fill="#555"/>
+      <circle cx="101" cy="251" r="2.5" fill="#555"/>
+      <circle cx="107" cy="250" r="2.5" fill="#555"/>
+    </g>
+    
+    <!-- Front Right Leg -->
+    <g id="front-right-leg">
+      <rect x="108" y="195" width="22" height="55" rx="10" fill="#363636"/>
+      <ellipse cx="119" cy="250" rx="14" ry="6" fill="#2D2D2D"/>
+      <circle cx="113" cy="250" r="2.5" fill="#4A4A4A"/>
+      <circle cx="119" cy="251" r="2.5" fill="#4A4A4A"/>
+      <circle cx="125" cy="250" r="2.5" fill="#4A4A4A"/>
+    </g>
+    
+    <!-- Back Left Leg -->
+    <g id="back-left-leg">
+      <rect x="168" y="192" width="24" height="58" rx="11" fill="#3D3D3D"/>
+      <ellipse cx="180" cy="250" rx="15" ry="6" fill="#333"/>
+      <circle cx="172" cy="250" r="2.5" fill="#555"/>
+      <circle cx="179" cy="251" r="2.5" fill="#555"/>
+      <circle cx="186" cy="250" r="2.5" fill="#555"/>
+    </g>
+    
+    <!-- Back Right Leg -->
+    <g id="back-right-leg">
+      <rect x="185" y="192" width="24" height="58" rx="11" fill="#363636"/>
+      <ellipse cx="197" cy="250" rx="15" ry="6" fill="#2D2D2D"/>
+      <circle cx="189" cy="250" r="2.5" fill="#4A4A4A"/>
+      <circle cx="197" cy="251" r="2.5" fill="#4A4A4A"/>
+      <circle cx="205" cy="250" r="2.5" fill="#4A4A4A"/>
+    </g>
+    
+    <!-- Tail -->
+    <path d="M215 148 Q228 142 232 150 Q236 160 230 170 Q228 174 232 178" stroke="#3D3D3D" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M230 174 Q234 180 228 184 Q232 188 230 192" stroke="#3D3D3D" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- Tail tuft -->
+    <circle cx="230" cy="192" r="4" fill="#2D2D2D"/>
+    
+    <!-- === DECORATIONS (Nettipattam & Ornaments) === -->
+    
+    <!-- Nettipattam (Forehead ornament) -->
+    <path d="M45 95 Q68 75 92 95" fill="#D4AF37" stroke="#B8860B" stroke-width="1"/>
+    <path d="M50 95 Q68 80 87 95" fill="#C5952B"/>
+    <!-- Nettipattam details -->
+    <circle cx="68" cy="88" r="5" fill="#FF4444" stroke="#D4AF37" stroke-width="1"/>
+    <circle cx="58" cy="92" r="3" fill="#4CAF50" stroke="#D4AF37" stroke-width="0.8"/>
+    <circle cx="78" cy="92" r="3" fill="#4CAF50" stroke="#D4AF37" stroke-width="0.8"/>
+    <circle cx="68" cy="88" r="2" fill="#FFD700"/>
+    
+    <!-- Gold chain on forehead -->
+    <path d="M48 100 Q68 92 90 100" stroke="#D4AF37" stroke-width="1.5" fill="none"/>
+    <path d="M50 104 Q68 96 88 104" stroke="#D4AF37" stroke-width="1" fill="none"/>
+    
+    <!-- Body blanket (Kambalam) -->
+    <path d="M85 130 Q140 118 200 135 Q205 155 200 175 Q140 190 85 175 Q80 155 85 130Z" 
+          fill="#8B0000" stroke="#D4AF37" stroke-width="1.5"/>
+    <!-- Blanket border pattern -->
+    <path d="M88 135 Q140 123 197 138" stroke="#D4AF37" stroke-width="1" fill="none"/>
+    <path d="M86 170 Q140 185 198 172" stroke="#D4AF37" stroke-width="1" fill="none"/>
+    <!-- Blanket decorative diamonds -->
+    <polygon points="120,148 125,142 130,148 125,154" fill="#D4AF37"/>
+    <polygon points="145,145 150,139 155,145 150,151" fill="#D4AF37"/>
+    <polygon points="170,148 175,142 180,148 175,154" fill="#D4AF37"/>
+    <!-- Small bells -->
+    <circle cx="110" cy="175" r="3" fill="#FFD700" stroke="#B8860B" stroke-width="0.5"/>
+    <circle cx="140" cy="180" r="3" fill="#FFD700" stroke="#B8860B" stroke-width="0.5"/>
+    <circle cx="170" cy="178" r="3" fill="#FFD700" stroke="#B8860B" stroke-width="0.5"/>
+    
+    <!-- Neck chain -->
+    <path d="M78 138 Q60 145 55 158 Q53 165 58 170" stroke="#D4AF37" stroke-width="2" fill="none"/>
+    <circle cx="58" cy="172" r="4" fill="#FFD700" stroke="#B8860B" stroke-width="0.8"/>
+    
+    <!-- Leg bangles -->
+    <rect x="94" y="225" width="18" height="5" rx="2" fill="#D4AF37" opacity="0.8"/>
+    <rect x="170" y="222" width="20" height="5" rx="2" fill="#D4AF37" opacity="0.8"/>
+    
+    <!-- === MAHOUT === -->
+    <g id="mahout-group">
+      <!-- Mahout body (sitting) -->
+      <!-- Legs draped over elephant -->
+      <path d="M115 120 Q120 135 125 145" stroke="#8B6F47" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M145 120 Q140 135 135 145" stroke="#8B6F47" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <!-- Feet -->
+      <ellipse cx="126" cy="147" rx="5" ry="3" fill="#8B6F47"/>
+      <ellipse cx="134" cy="147" rx="5" ry="3" fill="#8B6F47"/>
+      
+      <!-- Torso -->
+      <path d="M120 82 Q130 75 140 82 Q140 105 138 118 Q130 122 122 118 Q120 105 120 82Z" fill="#FFFFFF" stroke="#DDD" stroke-width="0.5"/>
+      <!-- Mundu (white dhoti) fold line -->
+      <path d="M122 110 Q130 108 138 110" stroke="#CCC" stroke-width="0.5" fill="none"/>
+      
+      <!-- Head -->
+      <circle cx="130" cy="68" r="14" fill="#C68642"/>
+      <!-- Face details -->
+      <ellipse cx="125" cy="66" rx="1.5" ry="2" fill="#333"/>
+      <ellipse cx="135" cy="66" rx="1.5" ry="2" fill="#333"/>
+      <path d="M128 72 Q130 74 132 72" stroke="#333" stroke-width="0.8" fill="none"/>
+      <!-- Mustache -->
+      <path d="M124 72 Q128 75 130 73" stroke="#333" stroke-width="0.8" fill="none"/>
+      <path d="M130 73 Q132 75 136 72" stroke="#333" stroke-width="0.8" fill="none"/>
+      
+      <!-- Hair / Turban -->
+      <path d="M116 62 Q120 48 130 45 Q140 48 144 62 Q142 56 130 54 Q118 56 116 62Z" fill="#8B0000"/>
+      <path d="M118 60 Q130 52 142 60" fill="#A00000"/>
+      <circle cx="130" cy="48" r="3" fill="#D4AF37"/>
+      
+      <!-- Arms -->
+      <!-- Left arm (holding elephant) -->
+      <path d="M120 88 Q110 95 105 108 Q102 115 100 118" stroke="#C68642" stroke-width="4" fill="none" stroke-linecap="round"/>
+      
+      <!-- Right arm (holding ankush/stick) -->
+      <path d="M140 88 Q148 82 155 75 Q158 70 160 65" stroke="#C68642" stroke-width="4" fill="none" stroke-linecap="round"/>
+      
+      <!-- Ankush (elephant goad/stick) -->
+      <g id="ankush">
+        <line x1="152" y1="80" x2="170" y2="50" stroke="#8B4513" stroke-width="2.5" stroke-linecap="round"/>
+        <!-- Ankush hook -->
+        <path d="M170 50 Q175 45 172 40 Q168 36 164 40" stroke="#888" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <!-- Ankush tip -->
+        <circle cx="164" cy="40" r="1.5" fill="#AAA"/>
+      </g>
+    </g>
+  </g>
+</svg>

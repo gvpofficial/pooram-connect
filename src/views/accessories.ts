@@ -235,7 +235,7 @@ export function renderAccessoryDetail(params: Record<string, string>) {
             </div>
           `
         : `
-          <div style="padding: 16px; background-color: rgba(239, 108, 0, 0.15); border-radius: 8px; border-left: 4px solid #FFA726; color: #FFA726; font-size: 0.9rem;">
+          <div style="padding: 16px; background-color: rgba(239, 108, 0, 0.15); border-radius: 8px; border-left: 4px solid var(--color-pending); color: var(--color-pending); font-size: 0.9rem;">
             <strong>Verification Pending:</strong> Your committee registration is currently undergoing administrative review. You will be able to book accessories once verified.
           </div>
         `

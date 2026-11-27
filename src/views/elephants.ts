@@ -31,7 +31,7 @@ export function renderElephants(params: Record<string, string> = {}) {
                 Official state database of captive elephants in Kerala, synced with Kerala Forest & Wildlife Department & High Court records.
               </p>
             </div>
-            <div id="stats-badge" style="background: rgba(212, 175, 55, 0.12); border: 1px solid rgba(212, 175, 55, 0.3); padding: 8px 16px; border-radius: 8px; font-weight: 600; color: var(--gold-primary); font-size: 0.9rem;">
+            <div id="stats-badge" style="background: rgba(212, 175, 55, 0.12); border: 1px solid rgba(212, 175, 55, 0.3); padding: 8px 16px; border-radius: 8px; font-weight: 600; color: var(--gold-dark); font-size: 0.9rem;">
               Loading registry...
             </div>
           </div>
@@ -248,7 +248,7 @@ export function renderElephants(params: Record<string, string> = {}) {
                 </p>
 
                 ${ele.antecedents ? `
-                  <div style="margin-bottom: 12px; font-size: 0.75rem; color: #FFA726; background: rgba(255, 152, 0, 0.15); border: 1px solid rgba(255, 152, 0, 0.35); padding: 4px 8px; border-radius: 4px;">
+                  <div style="margin-bottom: 12px; font-size: 0.75rem; color: var(--color-pending); background: rgba(255, 152, 0, 0.15); border: 1px solid rgba(255, 152, 0, 0.35); padding: 4px 8px; border-radius: 4px;">
                     ⚠️ HC Record: ${ele.antecedents.substring(0, 50)}...
                   </div>
                 ` : ''}
@@ -404,7 +404,7 @@ export function renderElephantDetail(params: Record<string, string>) {
             </div>
           `
         : `
-          <div style="padding: 16px; background-color: #FFF3E0; border-radius: 8px; border-left: 4px solid #E65100; color: #E65100; font-size: 0.9rem;">
+          <div style="padding: 16px; background-color: rgba(239, 108, 0, 0.15); border-radius: 8px; border-left: 4px solid var(--color-pending); color: var(--color-pending); font-size: 0.9rem;">
             <strong>Verification Pending:</strong> Your committee registration is currently undergoing administrative review. You will be able to book elephants once verified.
           </div>
         `
@@ -447,9 +447,9 @@ export function renderElephantDetail(params: Record<string, string>) {
               <span class="badge badge-verified">Verified Government Registry</span>
               <span class="badge badge-confirmed">Reg: ${elephant.registrationNumber}</span>
               ${elephant.microchipNumber && elephant.microchipNumber !== 'NIL' ? `
-                <span class="badge" style="background: var(--maroon-primary); color: white;">Microchip: ${elephant.microchipNumber}</span>
+                <span class="badge badge-maroon">Microchip: ${elephant.microchipNumber}</span>
               ` : ''}
-              <span class="badge" style="background: rgba(212, 175, 55, 0.2); color: var(--gold-primary); font-weight: 700; border: 1px solid rgba(212, 175, 55, 0.4);">📍 ${elephant.district || 'Kerala'}</span>
+              <span class="badge" style="background: rgba(212, 175, 55, 0.2); color: var(--gold-dark); font-weight: 700; border: 1px solid rgba(212, 175, 55, 0.4);">📍 ${elephant.district || 'Kerala'}</span>
             </div>
 
             <!-- Card 1: Official Forest & Wildlife Dept Registry Record -->
@@ -493,11 +493,11 @@ export function renderElephantDetail(params: Record<string, string>) {
                 ⚖️ High Court & Veterinary Antecedents Record
               </h3>
               ${elephant.antecedents ? `
-                <div style="padding: 12px 16px; background: rgba(255, 152, 0, 0.15); border-left: 4px solid #FFA726; border-radius: 4px; font-size: 0.85rem; color: #FFA726; margin-bottom: 12px;">
+                <div style="padding: 12px 16px; background: rgba(255, 152, 0, 0.15); border-left: 4px solid var(--color-pending); border-radius: 4px; font-size: 0.85rem; color: var(--color-pending); margin-bottom: 12px;">
                   <strong>High Court Antecedent Filing:</strong> ${elephant.antecedents}
                 </div>
               ` : `
-                <div style="padding: 12px 16px; background: rgba(76, 175, 80, 0.15); border-left: 4px solid #81C784; border-radius: 4px; font-size: 0.85rem; color: #81C784; margin-bottom: 12px;">
+                <div style="padding: 12px 16px; background: rgba(76, 175, 80, 0.15); border-left: 4px solid var(--color-available); border-radius: 4px; font-size: 0.85rem; color: var(--color-available); margin-bottom: 12px;">
                   ✅ <strong>Clear Safety Track Record:</strong> No adverse fatal incident antecedents recorded in Kerala High Court captive elephant submissions.
                 </div>
               `}
@@ -529,11 +529,11 @@ export function renderElephantDetail(params: Record<string, string>) {
                 Verified festival committees can request ceremonial booking dates for ${elephant.name}.
               </p>
               
-              <div id="booking-error" style="color: var(--color-booked); background-color: #FFEBEE; padding: 12px; border-radius: 8px; font-size: 0.85rem; font-weight: 600; margin-bottom: 20px; display: none;">
+              <div id="booking-error" style="color: var(--color-booked); background-color: rgba(198, 40, 40, 0.15); border: 1px solid rgba(198, 40, 40, 0.35); padding: 12px; border-radius: 8px; font-size: 0.85rem; font-weight: 600; margin-bottom: 20px; display: none;">
                 ⚠️ <span id="error-msg"></span>
               </div>
 
-              <div id="booking-success" style="color: var(--color-available); background-color: #E8F5E9; padding: 12px; border-radius: 8px; font-size: 0.85rem; font-weight: 600; margin-bottom: 20px; display: none;">
+              <div id="booking-success" style="color: var(--color-available); background-color: rgba(46, 125, 50, 0.15); border: 1px solid rgba(46, 125, 50, 0.35); padding: 12px; border-radius: 8px; font-size: 0.85rem; font-weight: 600; margin-bottom: 20px; display: none;">
                 ✅ <span id="success-msg"></span>
               </div>
 

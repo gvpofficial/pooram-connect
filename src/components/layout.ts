@@ -64,7 +64,7 @@ export function renderLayout(contentHtml: string, currentPath: string): string {
             <div style="display: flex; align-items: center; margin-bottom: 16px;">
               <img src="${resolveUrl('/assets/brand/logo-dark.svg')}" alt="Pooram Connect Logo" style="height: 46px; width: auto; max-width: 100%; display: block;" />
             </div>
-            <p style="font-size: 0.85rem; color: var(--text-muted); max-width: 320px;">
+            <p style="font-size: 0.85rem; color: #D7C6BC; max-width: 320px;">
               The official centralized state ecosystem for temple festival planning, majestic elephant bookings, and traditional festival accessory rentals.
             </p>
           </div>
@@ -72,31 +72,31 @@ export function renderLayout(contentHtml: string, currentPath: string): string {
           <div>
             <h4 style="color: var(--text-light); font-size: 0.95rem; margin-bottom: 16px; font-family: var(--font-title);">Quick Links</h4>
             <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.85rem;">
-              <li><a href="/" style="color: var(--text-muted); transition: color 0.2s;">Home</a></li>
-              <li><a href="/festivals" style="color: var(--text-muted); transition: color 0.2s;">Festivals</a></li>
-              <li><a href="/elephants" style="color: var(--text-muted); transition: color 0.2s;">Elephants</a></li>
-              <li><a href="/accessories" style="color: var(--text-muted); transition: color 0.2s;">Accessories</a></li>
+              <li><a href="/" style="color: #D7C6BC; transition: color 0.2s;">Home</a></li>
+              <li><a href="/festivals" style="color: #D7C6BC; transition: color 0.2s;">Festivals</a></li>
+              <li><a href="/elephants" style="color: #D7C6BC; transition: color 0.2s;">Elephants</a></li>
+              <li><a href="/accessories" style="color: #D7C6BC; transition: color 0.2s;">Accessories</a></li>
             </ul>
           </div>
           
           <div>
             <h4 style="color: var(--text-light); font-size: 0.95rem; margin-bottom: 16px; font-family: var(--font-title);">Portal Access</h4>
             <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.85rem;">
-              <li><a href="/login" style="color: var(--text-muted); transition: color 0.2s;">Login to Portal</a></li>
-              <li><a href="/register" style="color: var(--text-muted); transition: color 0.2s;">Register New Account</a></li>
-              <li><a href="/dashboard" style="color: var(--text-muted); transition: color 0.2s;">User Dashboard</a></li>
+              <li><a href="/login" style="color: #D7C6BC; transition: color 0.2s;">Login to Portal</a></li>
+              <li><a href="/register" style="color: #D7C6BC; transition: color 0.2s;">Register New Account</a></li>
+              <li><a href="/dashboard" style="color: #D7C6BC; transition: color 0.2s;">User Dashboard</a></li>
             </ul>
           </div>
           
           <div>
             <h4 style="color: var(--text-light); font-size: 0.95rem; margin-bottom: 16px; font-family: var(--font-title);">State Authorities</h4>
-            <p style="font-size: 0.8rem; color: var(--text-muted);">
+            <p style="font-size: 0.8rem; color: #D7C6BC;">
               Administered by the Department of Devaswom, Government of Kerala. All rights reserved &copy; 2026.
             </p>
           </div>
         </div>
         
-        <div style="border-top: 1px solid rgba(255, 255, 255, 0.05); margin-top: 32px; padding-top: 20px; text-align: center; font-size: 0.75rem; color: var(--text-muted);">
+        <div style="border-top: 1px solid rgba(255, 255, 255, 0.05); margin-top: 32px; padding-top: 20px; text-align: center; font-size: 0.75rem; color: #D7C6BC;">
           <p>Designed and built for cultural heritage preservation and digital safety in animal bookings.</p>
         </div>
       </div>

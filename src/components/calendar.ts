@@ -140,7 +140,7 @@ export function renderCalendarWidget(
 
     const detailHtml = selectedDayInfo 
       ? `
-        <div style="margin-top: 24px; padding: 16px; border-radius: var(--border-radius-sm); border: 1px solid rgba(0,0,0,0.1); background-color: var(--ivory-bg);">
+        <div style="margin-top: 24px; padding: 16px; border-radius: var(--border-radius-sm); border: var(--border-clean); background-color: var(--ivory-bg);">
           <h4 style="font-size: 1rem; color: var(--maroon-primary); margin-bottom: 4px;">
             Schedule details for ${selectedDayInfo.date}
           </h4>

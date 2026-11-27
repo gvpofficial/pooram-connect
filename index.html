@@ -9,10 +9,12 @@
     <script>
       let theme = 'light';
       try {
-        theme = localStorage.getItem('pooram_theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        const savedTheme = localStorage.getItem('pooram_theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          theme = savedTheme;
+        }
       } catch (e) {
         console.warn('localStorage is unavailable:', e);
-        theme = (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       }
       document.documentElement.setAttribute('data-theme', theme);
     </script>
